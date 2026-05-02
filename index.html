@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Nomes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Lista de Nomes</h1>
+
+        <input type="text" id="nomeInput" placeholder="Digite um nome">
+
+        <p class="instrucao">
+            Clique nos botões abaixo para utilizar a opção desejada.
+        </p>
+
+        <div class="botoes">
+            <button onclick="adicionarNome()">Adicionar</button>
+            <button onclick="filtrarNomes()">Filtrar</button>
+            <button onclick="buscarNome()">Buscar</button>
+            <button onclick="transformarNomes()">Maiúsculas</button>
+            <button onclick="verificarNomes()">Verificar</button>
+            <button onclick="mostrarTodos()">Mostrar Todos</button>
+        </div>
+
+        <ul id="lista"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
